@@ -824,13 +824,14 @@
     {
       "school": "excellent",
       "kind": "学校説明会",
-      "title": "入学相談会",
+      "title": "第3回 入学相談会",
       "date": "2026-12-05",
-      "time": "9:00〜12:00",
+      "time": "9:00〜12:00（都合の良い時間に来校。相談希望者に個別に対応）",
+      "place": "本校1Fホール 会議室／教室",
       "target": "",
-      "apply": "申込不要",
-      "src": "https://mirai-compass.net/usr/eksrnh/event/evtIndex.jsf",
-      "srcLabel": "エクセラン イベント予約ページ"
+      "apply": "事前申込不要",
+      "src": "https://www.excellent.ed.jp/%e5%85%a5%e5%ad%a6%e7%9b%b8%e8%ab%87%e4%bc%9a%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+      "srcLabel": "エクセラン 入学相談会開催のお知らせ（入学相談2026）"
     },
     {
       "school": "arigasaki",
