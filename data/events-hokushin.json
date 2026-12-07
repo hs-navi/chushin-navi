@@ -355,12 +355,14 @@
       "kind": "学校説明会",
       "title": "第1回 学校説明会（学校概要説明・校舎見学・個別相談など）",
       "date": "2027-01-08",
-      "time": "18:00〜",
+      "time": "18:00〜（全体で30分程度の予定）",
       "place": "要確認（ページに記載なし）",
       "target": "中学生とその保護者",
-      "apply": "Web出願での申込（申込期間・締切は記載なし）",
+      "apply": "Web出願サイト（https://lsg.mescius.com/gakuen-nagano/app）から申込。申込期間は12/8〜2027/1/7 15:00",
       "src": "https://bgh.gakuen-nagano.ac.jp/preparation/preparation_high/",
-      "srcLabel": "文化学園長野 【高校】体験入学・模試・説明会"
+      "srcLabel": "文化学園長野 【高校】体験入学・模試・説明会",
+      "deadline": "2027-01-07",
+      "deadlineTime": "15:00"
     },
     {
       "school": "hokubu",
@@ -1900,6 +1902,42 @@
       "deadline": "2026-10-23",
       "src": "https://shino-hs.ed.jp/wp-content/uploads/2026/09/R%EF%BC%98-Trial-class.pdf",
       "srcLabel": "篠ノ井高校定時制 中学生体験入学のご案内"
+    },
+    {
+      "school": "shinonoi",
+      "kind": "その他",
+      "title": "ゆめまっしぐら教室 第1弾 バレーボール教室（部員がスタッフとして運営に参加）",
+      "date": "2027-01-09",
+      "time": "14:00〜",
+      "place": "篠ノ井高校 体育館",
+      "target": "地域の小学生・中学生",
+      "apply": "要確認（ページに申込方法の記載なし）",
+      "src": "https://shino-hs.ed.jp/archives/junior/post-7065",
+      "srcLabel": "篠ノ井高校 今年も開催します「ゆめまっしぐら教室」（2026/12/07）"
+    },
+    {
+      "school": "shinonoi",
+      "kind": "その他",
+      "title": "ゆめまっしぐら教室 第2弾 ギターマンドリン教室（部員がスタッフとして運営に参加）",
+      "date": "2027-01-30",
+      "time": "10:30〜",
+      "place": "篠ノ井高校 視聴覚室",
+      "target": "地域の小学生・中学生",
+      "apply": "要確認（ページに申込方法の記載なし）",
+      "src": "https://shino-hs.ed.jp/archives/junior/post-7065",
+      "srcLabel": "篠ノ井高校 今年も開催します「ゆめまっしぐら教室」（2026/12/07）"
+    },
+    {
+      "school": "shinonoi",
+      "kind": "その他",
+      "title": "ゆめまっしぐら教室 サッカー教室（部員がスタッフとして運営に参加）",
+      "date": "2027-02-27",
+      "time": "19:00〜",
+      "place": "千曲市サッカー場",
+      "target": "地域の小学生・中学生",
+      "apply": "要確認（ページに申込方法の記載なし）",
+      "src": "https://shino-hs.ed.jp/archives/junior/post-7065",
+      "srcLabel": "篠ノ井高校 今年も開催します「ゆめまっしぐら教室」（2026/12/07）"
     },
     {
       "school": "shinonoi-saikyo",
