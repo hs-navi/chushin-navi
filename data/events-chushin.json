@@ -543,12 +543,12 @@
       "school": "akashina",
       "kind": "公開授業",
       "title": "授業公開（全教科）",
-      "date": "2027-01-28",
-      "time": "13:00〜15:50（4〜6時限）※学校の授業公開実施計画（変更版）は1/26 13:00〜14:50（4・5時限）。県教委の9/28版一覧では1/28のため要確認",
-      "target": "",
+      "date": "2027-01-26",
+      "time": "13:40〜14:25（5時限）※学校の授業公開実施計画（12月8日更新）による。県教委の9/28版一覧では1/28",
+      "target": "どなたでも",
       "apply": "事前に教頭へ申込（0263-62-4388）",
-      "src": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/gyose/zenpan/tokei/gakuryoku/documents/documents/r8_koukai_kouki.pdf",
-      "srcLabel": "県教委 令和8年度 公開授業一覧（後期・9/28版）"
+      "src": "https://www.nagano-c.ed.jp/aksn-hs/information/R8_JyugyoKokaiHenkou3.pdf",
+      "srcLabel": "明科 令和8年度 授業公開実施計画（変更・12月8日更新）"
     },
     {
       "school": "minaminou",
