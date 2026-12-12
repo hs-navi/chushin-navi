@@ -908,6 +908,39 @@
       "srcLabel": "伊那西 中学生の皆様へ（年の表記なし。令和8年度の行事として掲載）"
     },
     {
+      "school": "inanishi",
+      "kind": "その他",
+      "title": "進学個別相談会（オンライン）",
+      "date": "2027-01-12",
+      "time": "16:00〜18:00（18:30終了予定）",
+      "place": "オンライン",
+      "apply": "申込方法の記載なし（学校のイベントはmiraicompassでの予約が必要と案内あり）。詳細は学校の入試案内ページを確認",
+      "src": "https://www.inanishi.net/entrance-exam1",
+      "srcLabel": "伊那西 入試案内（説明会・入試日程）"
+    },
+    {
+      "school": "inanishi",
+      "kind": "その他",
+      "title": "進学個別相談会（オンライン）",
+      "date": "2027-01-14",
+      "time": "16:00〜18:00（18:30終了予定）",
+      "place": "オンライン",
+      "apply": "申込方法の記載なし（学校のイベントはmiraicompassでの予約が必要と案内あり）。詳細は学校の入試案内ページを確認",
+      "src": "https://www.inanishi.net/entrance-exam1",
+      "srcLabel": "伊那西 入試案内（説明会・入試日程）"
+    },
+    {
+      "school": "inanishi",
+      "kind": "その他",
+      "title": "進学個別相談会（オンライン）",
+      "date": "2027-01-15",
+      "time": "16:00〜18:00（18:30終了予定）",
+      "place": "オンライン",
+      "apply": "申込方法の記載なし（学校のイベントはmiraicompassでの予約が必要と案内あり）。詳細は学校の入試案内ページを確認",
+      "src": "https://www.inanishi.net/entrance-exam1",
+      "srcLabel": "伊那西 入試案内（説明会・入試日程）"
+    },
+    {
       "school": "kamiina-nogyo",
       "kind": "体験入学",
       "title": "中学生体験入学・保護者向け学校説明会",
