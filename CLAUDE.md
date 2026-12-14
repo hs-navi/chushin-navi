@@ -80,4 +80,5 @@
 1. 公式サイトを確認して JSON を書き換える。全県を見るときは、地区ごとにサブエージェントを並行して動かし、各自は自分の地区のファイル（`events-<地区id>.json`・`nyushi-<地区id>.json`）だけを書き換える。共通のファイル（`events.json`・`nyushi.json`・`regions.json`）は最後にまとめて更新する。
 2. `node scripts/check.mjs` が OK になることを確認する。
 3. 変更点が分かるメッセージでコミットし、main に push する（GitHub Pages に数分で反映）。
-4. 毎日の更新用の指示文の案は `docs/daily-update-prompt.md`。
+4. push のあと `node scripts/check-site.mjs` で、公開サイトのデータが手元と同じ中身で読めるかを確認する。GitHub Pages の公開で JSON が空（0バイト）になり、ページが「データを読み込めませんでした」になったことがある（2026-12-14）。NG なら空のコミット（`git commit --allow-empty`）を push して公開し直し、もう一度確認する。
+5. 毎日の更新用の指示文の案は `docs/daily-update-prompt.md`。
