@@ -802,22 +802,23 @@
     {
       "school": "ina-kita",
       "kind": "公開授業",
-      "title": "課題研究発表会・探究発表会の公開",
+      "title": "令和8年度 課題研究発表会（普通科1・2年 探究発表／理数科1・2年 課題研究発表）",
       "date": "2027-01-30",
-      "time": "9:00〜12:05（1〜3時限）。普通科1・2年は総合的な探究の時間発表会、理数科1年・2年は課題研究発表会",
-      "target": "どなたでも参加可能",
-      "apply": "事前申込は不要（県の一覧による）",
-      "src": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/gyose/zenpan/tokei/gakuryoku/documents/documents/r8_koukai_kouki.pdf",
-      "srcLabel": "長野県教育委員会 令和8年度10月～3月の公開授業"
+      "time": "普通科1年 9:00〜11:30（グループによるポスターセッション）／普通科2年 9:10〜12:10（個人発表）／理数科1年 9:00〜11:20（CO2濃度測定器を用いた研究のグループ発表）／理数科2年 9:00〜11:00（グループによるポスターセッション）",
+      "place": "伊那北高校（普通科は各教室。会場は学校サイトと受付で案内。理数科1年は生物教室、理数科2年は物理教室）。校内に駐車場はなく、公共交通機関で来校",
+      "target": "県関係者・本校保護者・中学生・中学校教員・地域の方々",
+      "apply": "学校の案内に申込の記載なし（県の一覧では事前申込不要）。問い合わせは学校へメール（inakita-hs@pref.nagano.lg.jp）",
+      "src": "https://inakita.ed.jp/wp-content/uploads/2026/12/R8_kadaihappyou.pdf",
+      "srcLabel": "伊那北高校「課題研究発表会」について（ご案内・2026年12月15日）"
     },
     {
       "school": "ina-kita",
       "kind": "公開授業",
       "title": "理数科2年 課題研究発表会（オンライン配信）",
       "date": "2027-01-30",
-      "time": "13:00〜16:00（4〜6時限）",
-      "place": "オンライン配信",
-      "target": "どなたでも参加可能（オンライン）",
+      "time": "13:00〜16:00（4〜6時限）。学校の案内（12/15）では、理数科2年のグループによる口頭発表は12:30〜16:00・同窓会館2階で、公開対象は県関係者・2年理数科保護者。オンライン配信は学校の案内に記載がなく要確認",
+      "place": "オンライン配信（県の一覧による）",
+      "target": "県の一覧では、どなたでも参加可能（オンライン）",
       "apply": "事前申込は不要（県の一覧による）",
       "src": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/gyose/zenpan/tokei/gakuryoku/documents/documents/r8_koukai_kouki.pdf",
       "srcLabel": "長野県教育委員会 令和8年度10月～3月の公開授業"
@@ -1049,6 +1050,18 @@
       "apply": "事前申込は不要",
       "src": "https://www.nagano-c.ed.jp/komako/img/file63.pdf",
       "srcLabel": "駒ケ根工業高校 保護者説明会のご案内（PDF）"
+    },
+    {
+      "school": "komagane-kogyo",
+      "kind": "公開授業",
+      "title": "令和8年度 全校課題研究発表会",
+      "date": "2027-01-19",
+      "time": "受付12:20〜、発表会12:40〜15:30",
+      "place": "駒ケ根工業高校 体育館",
+      "target": "中学生・保護者（学校のお知らせで参加を呼びかけ）",
+      "apply": "申込方法の記載なし（要確認）",
+      "src": "https://www.nagano-c.ed.jp/komako/",
+      "srcLabel": "駒ケ根工業高校 課題研究発表会のお知らせ（トップページ）"
     },
     {
       "school": "matsukawa",
