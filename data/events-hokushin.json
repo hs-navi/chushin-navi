@@ -1509,12 +1509,13 @@
       "kind": "その他",
       "title": "入試相談会",
       "date": "2027-01-23",
-      "time": "要確認",
-      "place": "長野俊英高校（長野市篠ノ井御幣川1045）",
-      "target": "要確認",
-      "apply": "要確認（詳細は後日案内）",
-      "src": "https://shinonoi-gakuen.ac.jp/nagano-shun_ei/wp-content/uploads/2026/11/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AD%A6%E6%A0%A1%E8%AA%AC%E6%98%8E%E4%BC%9A%EF%BC%88%E3%83%81%E3%83%A9%E3%82%B7%EF%BC%89.pdf",
-      "srcLabel": "長野俊英 第3回学校説明会チラシ（PDF）"
+      "time": "要確認（学校のお知らせでは「詳細はチラシで確認」とあるが、チラシは公式サイトで確認できず）",
+      "place": "長野俊英高校（長野市篠ノ井御幣川1045）。駐車場なし（公共交通機関で来校）",
+      "target": "中学3年生と保護者",
+      "apply": "Web申込（https://lsg.mescius.com/shinonoigakuen/App）。申込期間は12/16〜1/18",
+      "deadline": "2027-01-18",
+      "src": "https://shinonoi-gakuen.ac.jp/nagano-shun_ei/2026/11/02/3314/",
+      "srcLabel": "長野俊英 【中学3年生の生徒の皆様ならびに保護者の皆様へ】令和8年度「入試相談会」について"
     },
     {
       "school": "nagano-shunei",
