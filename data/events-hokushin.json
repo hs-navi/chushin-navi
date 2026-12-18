@@ -540,14 +540,14 @@
     {
       "school": "matsushiro",
       "kind": "公開授業",
-      "title": "総合的な探究の時間（成果発表会）",
+      "title": "総合探究発表会（総合的な探究の時間の成果発表会）",
       "date": "2027-01-20",
       "time": "12:30～15:20（4～6時限）",
       "place": "松代高校",
-      "target": "どなたでも参加可能",
-      "apply": "不要",
-      "src": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/gyose/zenpan/tokei/gakuryoku/documents/documents/r8_koukai_kouki.pdf",
-      "srcLabel": "県教委 令和8年度10月～3月の公開授業（詳細は学校ページで要確認）"
+      "target": "どなたでも参加可能（県教委の公開授業一覧より）",
+      "apply": "不要（県教委の公開授業一覧より）",
+      "src": "https://matsushiro-hs.i-school.jp/file/1308",
+      "srcLabel": "松代高校 2026年度 公開授業日（チラシ・PDF。「1/20 12:30〜15:20 総合探究発表会」）"
     },
     {
       "school": "nagano",
