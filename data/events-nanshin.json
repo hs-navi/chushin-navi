@@ -366,14 +366,15 @@
     {
       "school": "anan",
       "kind": "公開授業",
-      "title": "探究学習成果発表会（午後の探究成果発表会）",
+      "title": "探究学習成果発表会",
       "date": "2027-01-27",
-      "time": "13:00～15:20",
-      "place": "阿南文化会館（阿南町西條2335-1）",
-      "target": "どなたでも参加可能",
-      "apply": "要",
-      "src": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/gyose/zenpan/tokei/gakuryoku/documents/r03koukai.html",
-      "srcLabel": "県教委 令和8年度 公開授業一覧（前期・後期）"
+      "time": "受付12:20～12:45、開会式12:50～12:55、発表会12:55～14:40（5つの講座で選考された2組ずつの発表）、閉会式14:40～15:05",
+      "place": "阿南町文化会館（阿南町西條2335番地1）",
+      "target": "地域の方、中学生とその保護者（本校保護者や他校職員も参加）",
+      "apply": "Googleフォーム（https://forms.gle/AvgqbDfv4xmLpb4q6）または阿南高校（0260-22-2052）へ連絡。当日は受付名簿に記入",
+      "deadline": "2027-01-18",
+      "src": "https://anan-hs.i-school.jp/file/7463",
+      "srcLabel": "阿南高校 探究学習成果発表会について（ご案内）（12月22日）"
     },
     {
       "school": "chino",
