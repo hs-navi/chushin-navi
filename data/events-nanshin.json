@@ -764,6 +764,19 @@
       "srcLabel": "飯田女子 中学生の皆様へ（第2回進学説明会。駐車場・持ち物 12/11更新）・イベント予約（mirai-compass）"
     },
     {
+      "school": "iidajoshi",
+      "kind": "その他",
+      "title": "入試相談会（全日制）",
+      "date": "2027-01-09",
+      "time": "9:00〜12:00（個別相談、入試出題傾向の説明ブース〈動画〉、費用の説明〈個別対応〉、学校生活の説明ブース、入試制度の説明ブース〈動画・対面〉）",
+      "place": "飯田女子高校",
+      "apply": "miraicompass（アカウントが必要）から申込（受付は2026-12-14から）",
+      "deadline": "2027-01-08",
+      "deadlineTime": "12:00",
+      "src": "https://mirai-compass.net/usr/iidajh/event/evtIndex.jsf",
+      "srcLabel": "飯田女子 イベント予約（mirai-compass）"
+    },
+    {
       "school": "ina-kita",
       "kind": "公開授業",
       "title": "令和8年度 授業公開（第1回）",
